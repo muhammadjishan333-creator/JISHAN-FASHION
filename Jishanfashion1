@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* 1. Global Vibes */
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #faf9f6; /* Modern Cream */
+            font-family: 'Helvetica', sans-serif;
+            color: #1a1a1a;
+        }
+
+        /* 2. Header Section */
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(to bottom, #ffe4e1, #faf9f6);
+        }
+
+        .brand-name {
+            font-size: 32px;
+            font-weight: 900;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin: 0;
+            color: #d4a373; /* Golden Sand */
+        }
+
+        .tagline {
+            font-size: 14px;
+            letter-spacing: 2px;
+            color: #6b705c;
+        }
+
+        /* 3. The Hero Banner */
+        .hero {
+            width: 90%;
+            margin: 20px auto;
+            height: 200px;
+            background: #e9edc9; /* Sage Green */
+            border-radius: 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            border: 2px solid #1a1a1a;
+        }
+
+        .hero-text {
+            font-size: 24px;
+            font-weight: bold;
+            z-index: 2;
+        }
+
+        /* 4. Product Grid (Mini) */
+        .collection {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            padding: 20px;
+        }
+
+        .item {
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 5px 5px 0px #d4a373; /* Aesthetic shadow */
+        }
+
+        .price {
+            font-weight: bold;
+            color: #bc6c25;
+        }
+
+        /* 5. The Shop Button */
+        .shop-now {
+            display: block;
+            width: 80%;
+            margin: 30px auto;
+            padding: 15px;
+            background-color: #1a1a1a;
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .shop-now:active {
+            transform: scale(0.95);
+            background-color: #d4a373;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <p class="tagline">ESTABLISHED 2026</p>
+        <h1 class="brand-name">Jishan Fashion</h1>
+        <p>Your Style, Your Statement. ✨</p>
+    </header>
+
+    <div class="hero">
+        <div class="hero-text">NEW DROP: SUMMER '26 🕶️</div>
+    </div>
+
+    <div class="collection">
+        <div class="item">
+            <p>Street Hoodie</p>
+            <p class="price">৳ 1200</p>
+        </div>
+        <div class="item">
+            <p>Retro Cargo</p>
+            <p class="price">৳ 1500</p>
+        </div>
+    </div>
+
+    <a href="#" class="shop-now" onclick="alert('Checking out the collection...')">SHOP THE LOOK 🛍️</a>
+
+</body>
+</html>
